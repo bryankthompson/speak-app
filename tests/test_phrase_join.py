@@ -30,9 +30,14 @@ def stock(casting, name, clauses):
     ("atlas", "atlas"), ("Atlas lead", "atlas"), ("steward-cockpit", "steward"),
     ("claude-workbench", "workbench lead"), ("Canvas lead", "canvas"),
     ("music-canvas", "canvas"), ("Prism-Maker", "prism"),
+    ("claude-workbench-speak-menu", "workbench lead"), ("speak-app-voice-docs", "speak-app"),
 ])
 def test_session_names_resolve_to_cast(casting, prefix, cast):
     assert phrase_join.resolve_cast(prefix, casting)["name"] == cast
+
+
+def test_unknown_lane_name_stays_unresolved(casting):
+    assert phrase_join.resolve_cast("totally-unknown-lane", casting) is None
 
 
 def test_known_clause_joins_two_stored_clips(casting):
