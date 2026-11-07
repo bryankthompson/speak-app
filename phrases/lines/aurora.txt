@@ -1,0 +1,16 @@
+# aurora: lead of the Canvas (video creation). Gates first, then attention-only.
+aurora: spend needs your approval
+aurora: video generation waiting for your go
+aurora: cost estimate ready to approve
+aurora: cost is over your budget
+aurora: still take waiting for approval
+aurora: video preview waiting for approval
+aurora: rollout needs your yes
+aurora: restart will lose unsaved work
+aurora: save or download needs your go
+aurora: clips are ready to review
+aurora: desk finished, report is waiting
+aurora: desk is blocked, needs a decision
+aurora: desk has a question for you
+aurora: provider timed out, check the desk
+aurora: render finished in Resolve
