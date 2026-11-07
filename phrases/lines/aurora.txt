@@ -26,3 +26,19 @@ aurora: push or delete needs your yes
 aurora: cut is ready to play
 aurora: Resolve bridge is not running
 aurora: dev needs a decision
+# added 2026-11-07 (Bryan ticked all 15 in the aurora tab; confirmed in the speak-app tab)
+aurora: content saved in the Canvas
+aurora: checkpoint saved
+aurora: save failed, check the desk
+aurora: we need to send that to Canvas dev
+aurora: sent to Canvas dev
+aurora: Canvas dev has reported
+aurora: Canvas lead has reported
+aurora: I think that will work
+aurora: that looks right to me
+aurora: good plan, let's do it
+aurora: that worked
+aurora: I'm not so sure about that
+aurora: that could go wrong
+aurora: let me check that first
+aurora: that did not work
