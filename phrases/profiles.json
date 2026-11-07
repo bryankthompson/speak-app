@@ -239,7 +239,7 @@
       "profile": "shimmer"
     },
     "aurora": {
-      "profile": "nova"
+      "profile": "arabella"
     },
     "eval-lab": {
       "profile": "alloy"
@@ -292,7 +292,7 @@
       "say": "canvas 2"
     },
     "aurora-apps": {
-      "profile": "nova",
+      "profile": "arabella",
       "say": "aurora"
     },
     "motion-tracking-core": {
