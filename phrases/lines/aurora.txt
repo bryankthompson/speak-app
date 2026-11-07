@@ -14,3 +14,15 @@ aurora: desk is blocked, needs a decision
 aurora: desk has a question for you
 aurora: provider timed out, check the desk
 aurora: render finished in Resolve
+# added 2026-11-07 (approved by Bryan, relayed by aurora-cockpit and confirmed in the speak-app tab)
+aurora: I have a question for you
+aurora: provider needs you to sign in
+aurora: desks need to save checkpoints
+aurora: ready to shut down
+aurora: desks are restarted and ready
+aurora: I need your budget first
+aurora: pick the clips to redo
+aurora: push or delete needs your yes
+aurora: cut is ready to play
+aurora: Resolve bridge is not running
+aurora: dev needs a decision

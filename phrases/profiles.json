@@ -302,6 +302,38 @@
     "prism-maker": {
       "profile": "sam",
       "say": "prism"
+    },
+    "maple": {
+      "profile": "arabella",
+      "say": "maple"
+    },
+    "maple-2": {
+      "profile": "arabella",
+      "say": "maple two"
+    },
+    "maple-3": {
+      "profile": "arabella",
+      "say": "maple three"
+    },
+    "moonlight": {
+      "profile": "arabella",
+      "say": "moonlight"
+    },
+    "creative-maple": {
+      "profile": "arabella",
+      "say": "creative maple"
+    },
+    "maple two": {
+      "profile": "arabella",
+      "say": "maple two"
+    },
+    "maple three": {
+      "profile": "arabella",
+      "say": "maple three"
+    },
+    "creative maple": {
+      "profile": "arabella",
+      "say": "creative maple"
     }
   }
 }
