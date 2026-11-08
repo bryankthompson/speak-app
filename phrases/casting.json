@@ -163,5 +163,21 @@
     "good night",
     "welcome back",
     "goodbye"
-  ]
+  ],
+  "expressive": {
+    "elevenlabs_settings": {
+      "stability": 0.3,
+      "similarity_boost": 0.5
+    },
+    "lines": [
+      "aurora: I think that will work",
+      "aurora: that looks right to me",
+      "aurora: good plan, let's do it",
+      "aurora: that worked",
+      "aurora: I'm not so sure about that",
+      "aurora: that could go wrong",
+      "aurora: let me check that first",
+      "aurora: that did not work"
+    ]
+  }
 }
