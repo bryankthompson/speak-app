@@ -334,6 +334,18 @@
     "creative maple": {
       "profile": "arabella",
       "say": "creative maple"
+    },
+    "showcase-site": {
+      "profile": "jon",
+      "say": "showcase site"
+    },
+    "aurora-dev": {
+      "profile": "daniel",
+      "say": "aurora dev"
+    },
+    "atlas-router": {
+      "profile": "fable",
+      "say": "atlas router"
     }
   }
 }
