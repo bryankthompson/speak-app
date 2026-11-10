@@ -30,6 +30,21 @@
       "voice": "alloy",
       "character": "neutral, clinical analyst"
     },
+    "ash": {
+      "provider": "openai",
+      "voice": "ash",
+      "character": "OpenAI ash, added for round two"
+    },
+    "coral": {
+      "provider": "openai",
+      "voice": "coral",
+      "character": "OpenAI coral, added for round two"
+    },
+    "sage": {
+      "provider": "openai",
+      "voice": "sage",
+      "character": "OpenAI sage, added for round two"
+    },
     "rachel": {
       "provider": "elevenlabs",
       "voice": "21m00Tcm4TlvDq8ikWAM",
@@ -257,7 +272,7 @@
       "profile": "antoni"
     },
     "form-helper": {
-      "profile": "elli"
+      "profile": "sage"
     },
     "ops-desk": {
       "profile": "arnold"
@@ -266,10 +281,11 @@
       "profile": "adam"
     },
     "prism": {
-      "profile": "sam"
+      "profile": "ash",
+      "say": "prism"
     },
     "ledger": {
-      "profile": "domi"
+      "profile": "coral"
     },
     "claude-workbench": {
       "profile": "echo",
@@ -300,7 +316,7 @@
       "say": "motion tracking"
     },
     "prism-maker": {
-      "profile": "sam",
+      "profile": "ash",
       "say": "prism"
     },
     "maple": {
