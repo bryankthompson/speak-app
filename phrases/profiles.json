@@ -362,6 +362,12 @@
     "atlas-router": {
       "profile": "fable",
       "say": "atlas router"
+    },
+    "console": {
+      "profile": "sam"
+    },
+    "my-canvas": {
+      "profile": "domi"
     }
   }
 }
